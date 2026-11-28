@@ -1,0 +1,25 @@
+{
+  "name": "career-link-services",
+  "version": "1.0.0",
+  "description": "CareerLink Networks SOA Talent Acquisition Engine",
+  "main": "index.js",
+  "scripts": {
+    "dev:all": "node start-all.js",
+    "start": "node start-all.js",
+    "test:backend": "powershell -Command \"mvn -f 'Career Link Services - Backend/CareerLinkEurekaServer/pom.xml' test; mvn -f 'Career Link Services - Backend/CareerLinkAPIGateway/pom.xml' test; mvn -f 'Career Link Services - Backend/CareerLinkAuthService/pom.xml' test; mvn -f 'Career Link Services - Backend/CareerLinkJobService/pom.xml' test; mvn -f 'Career Link Services - Backend/CareerLinkProfileService/pom.xml' test; mvn -f 'Career Link Services - Backend/CareerLinkApplicationService/pom.xml' test\"",
+    "build:frontend": "npm run --prefix \"Career Link Services - Forntend\" build"
+  },
+  "keywords": [
+    "careerlink",
+    "soa",
+    "microservices",
+    "react",
+    "spring-boot"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "jsdom": "^29.1.1"
+  }
+}
